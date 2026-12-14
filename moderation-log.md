@@ -1,3 +1,5 @@
+Zalksify has been suspended on Matrix for continued offensive chatter for tweek weeks until 2026-12-21.
+
 Malix was suspended for targeted harassment (insincere death threat) from 2026-10-06 to 2026-11-06.
 
 illdefined has been suspended from NixOS spaces (https://github.com/NixOS/nixpkgs-committers/pull/125)
