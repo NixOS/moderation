@@ -1,3 +1,5 @@
+yzhou216 has been suspended on GitHub for excessive violation of the LLM policy on nixpkgs for one week until 2026-12-20.
+
 Zalksify has been suspended on Matrix for continued offensive chatter for tweek weeks until 2026-12-21.
 
 Malix was suspended for targeted harassment (insincere death threat) from 2026-10-06 to 2026-11-06.
